@@ -1,0 +1,20 @@
+.WeatherInfo {
+    text-align: center;
+    margin-bottom: 25px;
+
+
+}
+
+.card-container {
+    display: flex;
+    gap: 1rem;
+    /* spacing between cards */
+    justify-content: center;
+}
+
+.card-container .MuiCard-root {
+    flex: 1;
+    /* all cards take equal space */
+    min-width: 300px;
+    max-width: 390px;
+}
